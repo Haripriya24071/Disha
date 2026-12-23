@@ -2,7 +2,7 @@
 
 > **Railway information every Indian passenger can actually understand.**  
 > *Design Thinking · B.Tech CSE · Team 3 · 2026*  
-> **Team:** Rithika Vijay · A B Sree Vaibhavi · R Hari Priya
+> **Team:** Rithika Vijay · A B Sree Vaibhavi · R.Hari Priya
 
 ---
 
